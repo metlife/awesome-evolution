@@ -70,8 +70,6 @@ While the Antarctic icefish built its antifreeze gene by copying and retrofittin
 
 ## De Novo Gene Birth
 
-- **[De novo gene birth](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008160/)** - 2020. The authors investigated the phenomenon of de novo gene birth, providing insights into the mechanisms by which new genes can arise from previously non-coding DNA and their evolutionary significance.
-
 - **[De novo gene birth — PLOS Genetics / PubMed Central (PMC6542195)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6542195/)** - 2019. The authors reviewed the phenomenon of de novo gene birth, providing insights into the mechanisms by which new genes can arise from previously non-coding DNA and their evolutionary significance.
 
 - **[De Novo Genes: Current Status and Future Goals — PubMed Central (PMC12708343)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12708343/)** - 2023. The authors reviewed the current status and future goals of research on de novo genes, providing insights into the mechanisms of new gene birth and their evolutionary implications.
