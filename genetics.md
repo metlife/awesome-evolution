@@ -15,6 +15,8 @@ title: Awesome Genetics List
 - [Gain of Function](#gain-of-function)
   - [Polar Ice Fish Adaptations](#polar-ice-fish-adaptations)
   - [The Human ARHGAP11B Gene](#the-human-arhgap11b-gene)
+- [De Novo Gene Birth](#de-novo-gene-birth)
+  - [Examples](#examples)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
