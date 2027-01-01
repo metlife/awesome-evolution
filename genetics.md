@@ -65,3 +65,23 @@ While the Antarctic icefish built its antifreeze gene by copying and retrofittin
 - **[The Original Discovery: Human-specific gene ARHGAP11B promotes basal progenitor amplification and neocortex expansion](https://pmc.ncbi.nlm.nih.gov/articles/PMC4392757/)** - 2015. The authors investigated the role of the human-specific gene ARHGAP11B in promoting basal progenitor amplification and neocortex expansion, providing insights into the molecular mechanisms underlying human brain evolution.
 
 - **[The Ferret Expansion Study: Human-specific ARHGAP11B induces hallmarks of neocortical expansion in developing ferret neocortex](https://elifesciences.org/articles/41241/)** - 2018. The authors investigated the effects of the human-specific gene ARHGAP11B on neocortical expansion in developing ferret neocortex, providing insights into the functional role of this gene in brain development.
+
+## De Novo Gene Birth
+
+- **[De novo gene birth](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008160/)** - 2020. The authors investigated the phenomenon of de novo gene birth, providing insights into the mechanisms by which new genes can arise from previously non-coding DNA and their evolutionary significance.
+
+- **[De novo gene birth — PLOS Genetics / PubMed Central (PMC6542195)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6542195/)** - 2019. The authors reviewed the phenomenon of de novo gene birth, providing insights into the mechanisms by which new genes can arise from previously non-coding DNA and their evolutionary significance.
+
+- **[De Novo Genes: Current Status and Future Goals — PubMed Central (PMC12708343)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12708343/)** - 2023. The authors reviewed the current status and future goals of research on de novo genes, providing insights into the mechanisms of new gene birth and their evolutionary implications.
+
+- **[De Novo Gene Emergence: Summary, Classification, and Guidelines — PubMed Central (PMC12605812)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12605812/)** - 2023. The authors provided a summary, classification, and guidelines for the study of de novo gene emergence, offering insights into the mechanisms and evolutionary significance of new gene birth.
+
+### Examples
+
+- **[A de novo evolved gene contributes to rice grain shape difference between indica and japonica](https://www.pnas.org/doi/10.1073/pnas.1910969117/)** - 2020. The authors investigated a de novo evolved gene that contributes to the difference in rice grain shape between indica and japonica varieties, providing insights into the functional impact of newly emerged genes.
+
+- **[De novo origination of a new protein-coding gene in Saccharomyces cerevisiae](https://www.pnas.org/doi/10.1073/pnas.1910921117/)** - 2020. The authors investigated the de novo origination of a new protein-coding gene in Saccharomyces cerevisiae, providing insights into the mechanisms and functional impact of newly emerged genes in yeast.
+
+- **[A de novo originated gene depresses budding yeast mating pathway and is repressed by the protein encoded by its antisense strand](https://pubmed.ncbi.nlm.nih.gov/20195295/)** - 2010. The authors investigated a de novo originated gene in budding yeast that depresses the mating pathway and is repressed by the protein encoded by its antisense strand, providing insights into the regulatory roles of newly emerged genes.
+
+- **[The origin and structural evolution of de novo genes in Drosophila](https://www.nature.com/articles/s41467-024-45028-1/)** - 2024. The authors investigated de novo gene evolution in Drosophila, providing insights into the functional roles and evolutionary dynamics of newly emerged genes.
